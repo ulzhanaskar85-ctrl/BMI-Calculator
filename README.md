@@ -88,3 +88,16 @@ This project helped me understand the fundamentals of server-side programming wi
 
 **GitHub Repository:**  
 https://github.com/ulzhanaskar85-ctrl/BMI-Calculator
+## 9. Application Screenshots
+
+### Homepage
+
+![BMI Calculator Homepage](screenshots/homepage.png)
+
+### BMI Calculation Result
+
+![BMI Calculator Result](screenshots/bmi-result.png)
+
+### Input Validation
+
+![BMI Calculator Input Validation](screenshots/validation.png)
